@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧉ing Mates - Tienda Completa</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="tiendamates.js"></script>
+</head>
+<body>
+    <!-- Encabezado de la página -->
+    <header>
+        <div class="header-content">
+            <h1>🧉ing Mates</h1>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#mates">Mates</a></li>
+                    <li><a href="#stickers">Stickers</a></li>
+                    <li><a href="#bombillas">Bombillas</a></li>
+                    <li><a href="#termos">Termos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección principal -->
+    <main>
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h2>Bienvenidos a nuestra tienda</h2>
+                <p>Tradición, calidad y sabor en cada mate. Descubre nuestra colección completa de productos para la perfecta experiencia del mate.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-text">Productos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">20</span>
+                        <span class="stat-text">Años de experiencia</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-text">Clientes felices</span>
+                    </div>
+                </div>
+                <a href="#mates" class="cta-button">Ver Productos</a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN MATES -->
+        <section id="mates" class="products-section">
+            <h2>🧉 Mates Artesanales</h2>
+            <div class="products-grid">
+                <!-- Mate 1 -->
+                <article class="product-card" data-category="mates">
+                    <div class="product-image">
+                        <span class="product-emoji">🎃</span>
+                        <div class="product-badge">Premium</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mate Calabaza Premium</h3>
+                        <p>Mate tradicional de calabaza curada, perfecto para los amantes del sabor auténtico.</p>
+                        <div class="product-price">$25.000</div>
+                        <button class="buy-button" data-product="calabaza">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Mate 2 -->
+                <article class="product-card" data-category="mates">
+                    <div class="product-image">
+                        <span class="product-emoji">🪵</span>
+                        <div class="product-badge">Artesanal</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mate de Algarrobo</h3>
+                        <p>Tallado en madera de algarrobo, con diseños únicos y acabado artesanal.</p>
+                        <div class="product-price">$35.000</div>
+                        <button class="buy-button" data-product="algarrobo">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Mate 3 -->
+                <article class="product-card" data-category="mates">
+                    <div class="product-image">
+                        <span class="product-emoji">⚡</span>
+                        <div class="product-badge">Exclusivo</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mate de Alpaca</h3>
+                        <p>Elegante mate de alpaca con grabados personalizados, ideal para regalar.</p>
+                        <div class="product-price">$45.000</div>
+                        <button class="buy-button" data-product="alpaca">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Mate 4 -->
+                <article class="product-card" data-category="mates">
+                    <div class="product-image">
+                        <span class="product-emoji">🌿</span>
+                        <div class="product-badge">Completo</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Kit Mate Completo</h3>
+                        <p>Mate + bombilla + yerba premium + termo. Todo lo que necesitas para empezar.</p>
+                        <div class="product-price">$65.000</div>
+                        <button class="buy-button" data-product="kit">Agregar al Carrito</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN STICKERS -->
+        <section id="stickers" class="products-section">
+            <h2>🏷️ Stickers y Calcomanías</h2>
+            <div class="products-grid">
+                <!-- Sticker 1 -->
+                <article class="product-card" data-category="stickers">
+                    <div class="product-image">
+                        <span class="product-emoji">🧉</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pack Stickers Mate</h3>
+                        <p>Set de 10 stickers temáticos de mate para personalizar tus objetos.</p>
+                        <div class="product-price">$2.500</div>
+                        <button class="buy-button" data-product="stickers-mate">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Sticker 2 -->
+                <article class="product-card" data-category="stickers">
+                    <div class="product-image">
+                        <span class="product-emoji">🇦🇷</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Stickers Argentinos</h3>
+                        <p>Diseños patrióticos y frases típicas argentinas relacionadas al mate.</p>
+                        <div class="product-price">$3.000</div>
+                        <button class="buy-button" data-product="stickers-argentina">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Sticker 3 -->
+                <article class="product-card" data-category="stickers">
+                    <div class="product-image">
+                        <span class="product-emoji">💬</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Stickers con Frases</h3>
+                        <p>"Mate amargo y la vida igual", "Sin mate no hay charla" y más frases.</p>
+                        <div class="product-price">$2.800</div>
+                        <button class="buy-button" data-product="stickers-frases">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Sticker 4 -->
+                <article class="product-card" data-category="stickers">
+                    <div class="product-image">
+                        <span class="product-emoji">✨</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Stickers Holográficos</h3>
+                        <p>Diseños exclusivos con efectos holográficos y acabado premium.</p>
+                        <div class="product-price">$4.500</div>
+                        <button class="buy-button" data-product="stickers-holo">Agregar al Carrito</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN BOMBILLAS -->
+        <section id="bombillas" class="products-section">
+            <h2>🥤 Bombillas</h2>
+            <div class="products-grid">
+                <!-- Bombilla 1 -->
+                <article class="product-card" data-category="bombillas">
+                    <div class="product-image">
+                        <span class="product-emoji">🥈</span>
+                        <div class="product-badge">Clásica</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bombilla Alpaca Clásica</h3>
+                        <p>Bombilla tradicional de alpaca con filtro removible y acabado pulido.</p>
+                        <div class="product-price">$8.500</div>
+                        <button class="buy-button" data-product="bombilla-alpaca">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Bombilla 2 -->
+                <article class="product-card" data-category="bombillas">
+                    <div class="product-image">
+                        <span class="product-emoji">🌟</span>
+                        <div class="product-badge">Premium</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bombilla Acero Inoxidable</h3>
+                        <p>Resistente y duradera, fácil de limpiar con filtro de micro-orificios.</p>
+                        <div class="product-price">$12.000</div>
+                        <button class="buy-button" data-product="bombilla-acero">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Bombilla 3 -->
+                <article class="product-card" data-category="bombillas">
+                    <div class="product-image">
+                        <span class="product-emoji">🎨</span>
+                        <div class="product-badge">Artística</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bombilla Diseño Grabado</h3>
+                        <p>Con grabados artesanales únicos y personalización disponible.</p>
+                        <div class="product-price">$15.500</div>
+                        <button class="buy-button" data-product="bombilla-grabada">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Bombilla 4 -->
+                <article class="product-card" data-category="bombillas">
+                    <div class="product-image">
+                        <span class="product-emoji">🔥</span>
+                        <div class="product-badge">Pro</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bombilla Profesional</h3>
+                        <p>Para los verdaderos conocedores, con filtro especial anti-obstrucción.</p>
+                        <div class="product-price">$18.000</div>
+                        <button class="buy-button" data-product="bombilla-pro">Agregar al Carrito</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN TERMOS -->
+        <section id="termos" class="products-section">
+            <h2>🔥 Termos</h2>
+            <div class="products-grid">
+                <!-- Termo 1 -->
+                <article class="product-card" data-category="termos">
+                    <div class="product-image">
+                        <span class="product-emoji">🌡️</span>
+                        <div class="product-badge">1L</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Termo Clásico 1L</h3>
+                        <p>Termo tradicional de acero inoxidable, mantiene temperatura 24hs.</p>
+                        <div class="product-price">$25.000</div>
+                        <button class="buy-button" data-product="termo-1l">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Termo 2 -->
+                <article class="product-card" data-category="termos">
+                    <div class="product-image">
+                        <span class="product-emoji">⚡</span>
+                        <div class="product-badge">Stanley</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Termo Stanley Mate</h3>
+                        <p>La marca de confianza para materos exigentes. 1.2L de capacidad.</p>
+                        <div class="product-price">$45.000</div>
+                        <button class="buy-button" data-product="termo-stanley">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Termo 3 -->
+                <article class="product-card" data-category="termos">
+                    <div class="product-image">
+                        <span class="product-emoji">🎯</span>
+                        <div class="product-badge">Pico Cebador</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Termo con Pico Cebador</h3>
+                        <p>Diseño especial con pico para cebar mate de forma perfecta.</p>
+                        <div class="product-price">$35.000</div>
+                        <button class="buy-button" data-product="termo-cebador">Agregar al Carrito</button>
+                    </div>
+                </article>
+
+                <!-- Termo 4 -->
+                <article class="product-card" data-category="termos">
+                    <div class="product-image">
+                        <span class="product-emoji">🌈</span>
+                        <div class="product-badge">Personalizado</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Termo Personalizado</h3>
+                        <p>Elige tu diseño, color y grabado personalizado. Varios tamaños.</p>
+                        <div class="product-price">$38.000</div>
+                        <button class="buy-button" data-product="termo-personalizado">Agregar al Carrito</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="contact-section">
+            <h2>📞 Contacto</h2>
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <h3>Envíanos un mensaje</h3>
+                        
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                        
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono">
+                        
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        
+                        <button type="submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <p>Av. San Martín 1234<br>Bahía Blanca, Buenos Aires</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📞</span>
+                        <p><a href="tel:+5402915069511">(0291) 506-9511</a></p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📧</span>
+                        <p><a href="mailto:tomasleguiza83@gmail.com">tomasleguiza83@gmail.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📱</span>
+                        <p><a href="https://wa.me/5402915069511">WhatsApp: 291 506-9511</a></p>
+                    </div>
+
+                    <div class="horarios">
+                        <h4>Horarios de Atención</h4>
+                        <div class="horario-item">
+                            <span>Lunes a Viernes:</span>
+                            <span>9:00 - 18:00</span>
+                        </div>
+                        <div class="horario-item">
+                            <span>Sábados:</span>
+                            <span>9:00 - 13:00</span>
+                        </div>
+                        <div class="horario-item">
+                            <span>Domingos:</span>
+                            <span>Cerrado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🧉ing Mates</h3>
+                <p>Tu tienda de confianza para todo lo relacionado al mate desde 2005.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com/ingmates">📷 Instagram</a>
+                    <a href="https://facebook.com/ingmates">👤 Facebook</a>
+                    <a href="https://wa.me/5402915069511">💬 WhatsApp</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Información</h4>
+                <ul>
+                    <li><a href="#envios">Envíos</a></li>
+                    <li><a href="#garantia">Garantía</a></li>
+                    <li><a href="#cuidados">Cuidado del Mate</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 🧉ing Mates. Todos los derechos reservados.</p>
+            <small>Desarrollado con ❤️ en Bahía Blanca, Argentina</small>
+        </div>
+    </footer>
+
+    <script src="tiendamates.js"></script>
+</body>
+</html>
